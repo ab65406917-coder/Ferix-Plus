@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ferix Plus - AI Trading Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+  <main class="phone-shell">
+    <header class="app-header">
+      <div class="brand-lockup">
+        <div class="brand-mark">F</div>
+        <div>
+          <p class="eyebrow">LIVE MARKET ENGINE</p>
+          <h1>Ferix <span>Plus</span></h1>
+        </div>
+      </div>
+    </header>
+
+    <div class="asset-card glass-card">
+      <div>
+        <p class="eyebrow">Trading Pair</p>
+        <select id="pairSelect" class="pair-select">
+          <option value="frxEURUSD">EUR/USD (OTC)</option>
+          <option value="frxAUDCAD">AUD/CAD (OTC)</option>
+          <option value="frxGBPJPY">GBP/JPY (OTC)</option>
+        </select>
+      </div>
+      <div class="accuracy-badge">PREMIUM 99%</div>
+    </div>
+
+    <div class="chart-card glass-card">
+      <div id="priceLine" class="price-line">Connecting to Market...</div>
+      <div id="candles" class="candles">
+        </div>
+    </div>
+
+    <div class="trade-grid">
+      <div id="signalCard" class="signal-card wait">
+        <span>AI SIGNAL</span>
+        <strong id="signalValue">ANALYZING</strong>
+        <small id="signalDetail">Confirming Trend...</small>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
